@@ -1,0 +1,11 @@
+{
+    "r.alwaysUseActiveTerminal": true,
+    "r.bracketedPaste": true,
+    "r.sessionWatcher": true,
+    "r.rterm.mac": "/users/mwagwabi/miniconda3/bin/radian",
+    "r.rpath.mac": "/library/Frameworks/R.framework/Resources/bin/R",
+    "workbench.startupEditor": "none",
+    "git.autofetch": true,
+    "r.lsp.lang": "/library/Frameworks/R.framework/Resources/bin/R",
+    "workbench.editor.empty.hint": "hidden"
+}
